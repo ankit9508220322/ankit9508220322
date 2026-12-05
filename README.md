@@ -119,20 +119,18 @@ Ankit.say_hi()
 
 ---
 
-## 🚀 Featured Projects <sub>(click any card to open the repo)</sub>
+## 🚀 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/ankit9508220322/quiz_project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ankit9508220322&repo=quiz_project&theme=tokyonight&hide_border=true" alt="quiz_project" /></a>
-  <a href="https://github.com/ankit9508220322/Calculator_website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ankit9508220322&repo=Calculator_website&theme=tokyonight&hide_border=true" alt="Calculator_website" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/ankit9508220322/MusicPlayer-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ankit9508220322&repo=MusicPlayer-&theme=tokyonight&hide_border=true" alt="MusicPlayer" /></a>
-  <a href="https://github.com/ankit9508220322/make-you-stopwatch-new-projects-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ankit9508220322&repo=make-you-stopwatch-new-projects-&theme=tokyonight&hide_border=true" alt="Stopwatch" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/ankit9508220322/Pythone_Programe"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ankit9508220322&repo=Pythone_Programe&theme=tokyonight&hide_border=true" alt="Pythone_Programe" /></a>
-  <a href="https://github.com/ankit9508220322/Age_calculate_project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ankit9508220322&repo=Age_calculate_project&theme=tokyonight&hide_border=true" alt="Age_calculate_project" /></a>
-</p>
+_Click any project name to open its GitHub repository._
+
+| Project | Repository |
+|---|---|
+| 📝 Quiz Project | [Open Repository](https://github.com/ankit9508220322/quiz_project) |
+| 🧮 Calculator Website | [Open Repository](https://github.com/ankit9508220322/Calculator_website) |
+| 🎵 Music Player | [Open Repository](https://github.com/ankit9508220322/MusicPlayer-) |
+| ⏱️ Stopwatch | [Open Repository](https://github.com/ankit9508220322/make-you-stopwatch-new-projects-) |
+| 🐍 Python Programs | [Open Repository](https://github.com/ankit9508220322/Pythone_Programe) |
+| 🎂 Age Calculator | [Open Repository](https://github.com/ankit9508220322/Age_calculate_project) |
 
 <details>
 <summary><b>📂 More projects & ideas I've built / am building</b></summary>
@@ -157,11 +155,14 @@ Ankit.say_hi()
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ankit9508220322&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankit9508220322&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" />
+  <a href="https://github.com/ankit9508220322?tab=followers">
+    <img src="https://img.shields.io/github/followers/ankit9508220322?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" />
+  </a>
+  <a href="https://github.com/ankit9508220322?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-Public_Repositories-2ea44f?style=for-the-badge&logo=github" alt="Explore public repositories" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=ankit9508220322&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=ankit9508220322&theme=tokyonight&hide_border=true" alt="streak" /></p>
-<p align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ankit9508220322&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" /></p>
 
 ---
 
